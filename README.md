@@ -1,17 +1,17 @@
 <div align="center">
 
-# ⚡ Davin Rahmada Adkha 🔨
+# Davin Rahmada Adkha
 **Mahasiswa Sistem Informasi**
 
 </div>
 
-## 👋 Tentang Saya
+## Tentang Saya
 Mahasiswa Sistem Informasi yang memiliki ketertarikan pada Software Development, Backend Engineering, Data Analytics, dan Cybersecurity. Senang mengeksplorasi teknologi, membangun solusi berbasis perangkat lunak, serta mengolah data menjadi informasi yang bernilai. Terus belajar, berkembang, dan berinovasi melalui setiap proyek dan kolaborasi.
 
-- 🔭 **Sedang mengerjakan:** Proyek pengembangan web berbasis Laravel & Vue.js
-- 🛡️ **Sedang mendalami:** Keamanan Informasi untuk Website dan Platform Sekolah
+- **Sedang mengerjakan:** Proyek pengembangan web berbasis Laravel & Vue.js
+- **Sedang mendalami:** Keamanan Informasi untuk Website dan Platform Sekolah
 
-## 🧰 Teknologi
+## Teknologi
 
 **Languages**
 
@@ -42,7 +42,7 @@ Mahasiswa Sistem Informasi yang memiliki ketertarikan pada Software Development,
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
-## 📊 Statistik GitHub
+## Statistik GitHub
 
 <div align="center">
 
@@ -53,7 +53,7 @@ Mahasiswa Sistem Informasi yang memiliki ketertarikan pada Software Development,
 
 </div>
 
-## 🚀 Pertempuran Kontribusi
+## Pertempuran Kontribusi
 
 <div align="center">
 
