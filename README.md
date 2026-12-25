@@ -46,10 +46,10 @@ Mahasiswa Sistem Informasi yang memiliki ketertarikan pada Software Development,
 
 <div align="center">
 
-![Statistik GitHub Davin](./profile/stats.svg)
-![Bahasa terpopuler](./profile/top-langs.svg)
+![Statistik GitHub Davin](https://github-readme-stats.vercel.app/api?username=Davinrach&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFC83D&icon_color=4FC3F7&text_color=E6EDF3)
+![Bahasa terpopuler](https://github-readme-stats.vercel.app/api/top-langs/?username=Davinrach&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFC83D&text_color=E6EDF3)
 
-![Streak GitHub Davin](./profile/streak.svg)
+![Streak GitHub Davin](https://streak-stats.demolab.com/?user=Davinrach&hide_border=true&background=0D1117&ring=FFC83D&fire=4FC3F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=FFC83D&sideLabels=4FC3F7&dates=8B949E)
 
 </div>
 
